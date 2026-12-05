@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#087A45">
+
+    <title>HelpNow | Emergency Assistance</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Professional icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<main class="main-container">
+
+    <!-- BRAND HEADER -->
+    <header class="header">
+
+        <h1>Help<span>Now</span></h1>
+
+        <p class="tagline">
+            Your Safety. Our Priority.
+        </p>
+
+        <div class="header-line"></div>
+
+    </header>
+
+
+    <!-- OWNER PROFILE -->
+    <section class="owner-section">
+
+        <div class="profile-image">
+
+            <!-- Replace owner.jpg with your actual photo -->
+
+            <img src="my.jpg"
+                 alt="Sachin Kumar"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+            <div class="image-fallback">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+        </div>
+
+        <div class="qr-information">
+
+            <span class="qr-label">
+                REGISTERED QR ID
+            </span>
+
+            <h3>AFDSB885</h3>
+
+            <span class="verified">
+                <i class="fa-solid fa-circle-check"></i>
+                Verified Vehicle Profile
+            </span>
+
+        </div>
+
+        <h2 class="owner-name">
+            Sachin Kumar
+        </h2>
+
+        <p class="owner-subtitle">
+            Registered Vehicle Owner
+        </p>
+
+    </section>
+
+
+    <!-- PERSONAL INFORMATION -->
+    <section class="details-section">
+
+        <div class="section-heading">
+            <i class="fa-solid fa-address-card"></i>
+            <h3>Emergency Information</h3>
+        </div>
+
+        <div class="glass-card">
+
+            <div class="detail-item">
+                <div class="detail-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div class="detail-content">
+                    <span>Full Name</span>
+                    <strong>Sachin Kumar</strong>
+                </div>
+            </div>
+
+
+            <div class="detail-item">
+                <div class="detail-icon">
+                    <i class="fa-solid fa-calendar"></i>
+                </div>
+
+                <div class="detail-content">
+                    <span>Age</span>
+                    <strong>23 Years</strong>
+                </div>
+            </div>
+
+
+            <div class="detail-item">
+                <div class="detail-icon heart-pulse">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+
+                <div class="detail-content">
+                    <span>Health Issue</span>
+                    <strong>Nothing</strong>
+                </div>
+            </div>
+
+
+            <div class="detail-item">
+                <div class="detail-icon blood-icon">
+                    <i class="fa-solid fa-droplet"></i>
+                </div>
+
+                <div class="detail-content">
+                    <span>Blood Group</span>
+                    <strong>A+</strong>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="privacy-note">
+            <i class="fa-solid fa-shield-halved"></i>
+            Information provided for emergency assistance.
+        </p>
+
+    </section>
+
+
+    <!-- EMERGENCY ALERT -->
+    <section class="alert-section">
+
+        <div class="alert-heading">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <h3>Need Emergency Help?</h3>
+        </div>
+
+        <p>
+            Notify the registered emergency contact
+            with your current location.
+        </p>
+
+        <button class="alert-button" id="alertButton">
+
+            <i class="fa-solid fa-bell"></i>
+
+            <span>SEND EMERGENCY ALERT</span>
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </button>
+
+        <p id="alertStatus" class="alert-status" aria-live="polite">
+            Your location will be requested before opening SMS.
+        </p>
+
+    </section>
+
+
+    <!-- EMERGENCY CONTACTS -->
+    <section class="contacts-section">
+
+        <div class="section-heading">
+            <i class="fa-solid fa-phone-volume"></i>
+            <h3>Emergency Assistance</h3>
+        </div>
+
+        <div class="contact-grid">
+
+
+            <!-- POLICE -->
+            <a href="tel:112" class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <div class="contact-text">
+                    <strong>Police</strong>
+                    <span>Emergency Support</span>
+                </div>
+
+                <i class="fa-solid fa-chevron-right contact-arrow"></i>
+
+            </a>
+
+
+            <!-- FAMILY -->
+            <a href="tel:6280946146" class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+
+                <div class="contact-text">
+                    <strong>Family</strong>
+                    <span>Contact Family</span>
+                </div>
+
+                <i class="fa-solid fa-chevron-right contact-arrow"></i>
+
+            </a>
+
+
+            <!-- AMBULANCE -->
+            <a href="tel:1722756565" class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-truck-medical"></i>
+                </div>
+
+                <div class="contact-text">
+                    <strong>Ambulance</strong>
+                    <span>Medical Assistance</span>
+                </div>
+
+                <i class="fa-solid fa-chevron-right contact-arrow"></i>
+
+            </a>
+
+
+            <!-- TECHHEALTH -->
+            <a href="tel:9717365884" class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+
+                <div class="contact-text">
+                    <strong>Techealth</strong>
+                    <span>Company Support</span>
+                </div>
+
+                <i class="fa-solid fa-chevron-right contact-arrow"></i>
+
+            </a>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- VEHICLE ASSISTANCE -->
+    <section class="vehicle-section">
+
+        <a href="tel:+916200922552" class="vehicle-button">
+
+            <i class="fa-solid fa-car-side"></i>
+
+            <span>
+                <strong>Vehicle Assistance</strong>
+                <small>Get vehicle support</small>
+            </span>
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h3>Help<span>Now</span></h3>
+
+        <p>Because Every Life Matters.</p>
+
+        <div class="footer-line"></div>
+
+        <small>
+            Emergency Road Assistance Platform
+        </small>
+
+    </footer>
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
