@@ -2,7 +2,7 @@
 const alertButton = document.getElementById("alertButton");
 const alertStatus = document.getElementById("alertStatus");
 
-const emergencyNumber = "+919717365884";
+const emergencyNumber = "+916280946146";
 
 const originalButton = `
     <i class="fa-solid fa-bell"></i>
@@ -38,8 +38,8 @@ alertButton.addEventListener("click", function () {
 
             const message =
                 `EMERGENCY ALERT! Sachin Kumar needs assistance. ` +
-                `Blood Group: O+. ` +
-                `Vehicle Number: XXXX. ` +
+                `Blood Group: A+. ` +
+                `Vehicle Number: JH024M6425. ` +
                 `Accident Location: ${mapLink}`;
 
             openSMS(message);
@@ -69,7 +69,7 @@ function showSMSWithoutLocation() {
 
     const message =
         "EMERGENCY ALERT! Sachin Kumar needs immediate assistance. " +
-        "Vehicle Number: XXXX. " +
+        "Vehicle Number: JH024M6425. " +
         "Location could not be obtained. Please contact immediately.";
 
     openSMS(message);

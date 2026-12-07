@@ -76,10 +76,10 @@ body {
 }
 
 .header-line {
-    height: 3px;
-    width: 65px;
+    height: 2px;
+    width: 150px;
     background: var(--green);
-    margin: 20px auto 0;
+    margin: 5px auto 0;
     border-radius: 10px;
 }
 
@@ -158,6 +158,8 @@ body {
     font-size: 27px;
     font-weight: 800;
     color: var(--green-dark);
+    
+    
 }
 
 .owner-subtitle {
@@ -414,48 +416,7 @@ body {
 }
 
 
-/* VEHICLE ASSISTANCE */
 
-.vehicle-section {
-    margin-bottom: 25px;
-}
-
-.vehicle-button {
-    min-height: 72px;
-    padding: 14px 18px;
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    background: var(--green);
-    color: var(--white);
-    border-radius: 13px;
-    text-decoration: none;
-    transition: 0.25s;
-}
-
-.vehicle-button > i:first-child {
-    font-size: 25px;
-}
-
-.vehicle-button span {
-    flex: 1;
-}
-
-.vehicle-button strong {
-    display: block;
-    font-size: 14px;
-}
-
-.vehicle-button small {
-    display: block;
-    margin-top: 5px;
-    font-size: 10px;
-}
-
-.vehicle-button:hover {
-    background: var(--red);
-    transform: translateY(-2px);
-}
 
 
 /* FOOTER */
@@ -485,9 +446,7 @@ body {
     border-radius: 10px;
 }
 
-.footer small {
-    font-size: 10px;
-}
+
 
 
 /* MOBILE RESPONSIVE */
