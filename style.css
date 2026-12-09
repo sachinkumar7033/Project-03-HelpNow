@@ -5,7 +5,7 @@
  */
 
 :root {
-    --green: #087A45;
+    --green: #198d57;
     --green-dark: #065B35;
     --red: #D71920;
     --white: #FFFFFF;
@@ -41,11 +41,13 @@ body {
     width: 100%;
     max-width: 480px;
     margin: auto;
-    background: var(--white);
+    background:#13ff7d17;
     padding: 25px;
     border-radius: 22px;
+    border: 1.5px solid rgba(8, 122, 69, 0.30);
     box-shadow: 0 10px 40px rgba(8, 122, 69, 0.10);
 }
+
 
 
 /* HEADER */
